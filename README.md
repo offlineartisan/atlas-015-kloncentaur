@@ -1,10 +1,16 @@
 # atlas-015-kloncentaur
 
-Klon Centaur overdrive emulation (RNN + WDF)
+**Gold boost** · Blend a clean boost with diode clipping.
+
+![Atlas 015 Gold boost CLAP editor with Gain, Treble, Clean and Pedal out controls](docs/screenshot.png)
+
+[More in Amps and pedals](https://github.com/offlineartisan/gedk-atlas#amps-and-pedals) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [jatinchowdhury18/KlonCentaur](https://github.com/jatinchowdhury18/KlonCentaur) (BSD-3-Clause) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Klon Centaur overdrive emulation (RNN + WDF)
 
 ## Download (Linux & macOS CLAP)
 
